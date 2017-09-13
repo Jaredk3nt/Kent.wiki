@@ -1,5 +1,3 @@
-## Docs
-
 #### Basics
 .k-container
 - provides a width constrained container for center-content
