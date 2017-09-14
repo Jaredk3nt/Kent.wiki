@@ -19,33 +19,32 @@
 
 ##### Modifiers
 
-*.sticky*       : Keeps navbar fixed at the top of the page through scrolling
+`.sticky` : Keeps navbar fixed at the top of the page through scrolling
 
-*.accented* : Adds a `$primary` accent border to the top of the navbar
+`.accented` : Adds a `$primary` accent border to the top of the navbar
 
-*.shadow*   : Adds a box-shadow to the navbar
+`.shadow` : Adds a box-shadow to the navbar
 
-*.dark*        : Triggers a dark navbar instead of a white navbar
+`.dark` : Triggers a dark navbar instead of a white navbar
 
 ##### Elements
 
-*.k-logo*      : Item that appears at the start used for logos/page titles
+`.k-logo`      : Item that appears at the start used for logos/page titles
 
-*.k-nav-list* : Container for navigation items
+`.k-nav-list` : Container for navigation items
 
-​	*.nav-end*     : Modifier to position list at the right of the nav
+- `.nav-end`    : Modifier to position list at the right of the nav
+- ​`.nav-center` : Modifier to position list in center of nav
 
-​	*.nav-center* : Modifier to position list in center of nav
+`.k-nav-item` : Child of `.k-nav-list`, used to hold a navigation item
 
-*.k-nav-item* : Child of *.k-nav-list*, used to hold a navigation item
+- ​`.is-dropdown` : Makes the item a dropdown item
 
-​	*.is-dropdown* : Makes the item a dropdown item
+​`.k-dropdown-title` : Holds the text for the dropdown
 
-​		*.k-dropdown-title* : Holds the text for the dropdown
+`.k-dropdown` : Container for the dropdown elements
 
-​		*.k-dropdown*         : Container for the dropdown elements
-
-​			*.k-dropdown-item* : Child of *.k-dropdown*
+​ `.k-dropdown-item` : Child of `.k-dropdown`
 
 ##### Usage
 
@@ -77,19 +76,18 @@
 
 ##### Modifiers
 
-*.large* : A larger sized hero
+`.large` : A larger sized hero
 
-*.dark*  : A dark color theme
+`.dark`  : A dark color theme
 
-*.light*  : A light color theme
+`.light`  : A light color theme
 
 ##### Elements
 
-*.k-hero-content* : Container for text within the hero
+`.k-hero-content` : Container for text within the hero
 
-​	*.k-title* : Child of *.k-hero-content* for title text
-
-​	*.k-subtitle* :  Child of *.k-hero-content* for subtitle text
+- `.k-title` : Child of `.k-hero-content` for title text
+- `.k-subtitle` :  Child of `.k-hero-content` for subtitle text
 
 ##### Usage
 
@@ -121,11 +119,11 @@
 
 ##### Modifiers
 
-*.rounded* : Rounds the edges of the button
+`.rounded` : Rounds the edges of the button
 
-*.bordered* : Makes the background of the button white and only displays the border
+`.bordered` : Makes the background of the button white and only displays the border
 
-*.primary*, *.info*, *.success*, *.warning*, *.error* : Color variations for the button
+`.primary`, `.info`, `.success`, `.warning`, `.error` : Color variations for the button
 
 ##### Usage
 
@@ -147,11 +145,11 @@
 
 ##### Modifiers
 
-*.centered*    : Centers the elements 
+`.centered` : Centers the elements 
 
-*.wrapped*    : Allows for column wrapping 
+`.wrapped` : Allows for column wrapping 
 
-*.borderless* : Removes gap spacing from between the columns
+`.borderless` : Removes gap spacing from between the columns
 
 ##### .k-column
 
@@ -159,17 +157,19 @@
 
 ###### Modifiers
 
-*.full-width*         : makes the column the full width of the grid
+`.full-width` : makes the column the full width of the grid
 
-*.one-quarter*     : makes the column 1/4 of the grid
+`.one-quarter`  : makes the column 1/4 of the grid
 
-*.one-half*           : makes the column 1/2 of the grid
+`.one-half` : makes the column 1/2 of the grid
 
-*.three-quarters* : makes the column 3/4 of the grid
+`.three-quarters` : makes the column 3/4 of the grid
 
-*.is-{x}* 		  : 12 point grid system modifier for sizing (1 -12)
+`.is-{x}` : 12 point grid system modifier for sizing (1 -12)
 
-*.center-content* : Centers the content of the column horizontally
+`.center-content` : Centers the content of the column horizontally
+
+##### Usage
 
 ```html
 <div class="k-grid">
@@ -179,11 +179,15 @@
 </div>
 ```
 
-#### Form
 
-.k-form
 
-- input, select, label, (more coming) stylings
+## Form
+
+### .k-form
+
+- input, select, label, and textarea
+
+##### Usage
 
 ```html
 <div class="k-field">
@@ -201,11 +205,15 @@
 </div>
 ```
 
-#### Table
 
-.k-table
+
+## Table
+
+### .k-table
 
 - striped, solid header, and selected modifiers
+
+##### Usage
 
 ```html
 <table class="k-table striped">
@@ -228,9 +236,11 @@
 </table>
 ```
 
-### Nightmode (Beta feature)
 
-.k-nightmode
+
+## Nightmode
+
+### .k-nightmode
 
 - Global night-mode styling on all current components
 
@@ -240,52 +250,8 @@
 </body>
 ```
 
-### Variables
+
+
+## Variables
 
 The base modifiable SCSS variables for the styles. All variables can be overwritten by defining them before importing Kent.
-
-```scss
-// color variables
-$white
-$black
-$grey
-$grey-light
-$grey-dark
-$grey-very-light
-$blue
-$green
-$purple
-$red
-$yellow
-$primary
-$info
-$success
-$warning
-$error
-$background-color
-$heading-color
-$text-color
-$link-color
-$link-hover
-```
-
-```scss
-// size variables
-$text-size-very-large
-$text-size-large
-$text-size-medium
-$text-size-normal
-$text-size-small
-$text-size-very-small
-$weight-bold
-$weight-semibold
-$weight-normal
-$weight-light
-$tablet
-$laptop
-$desktop
-$large-desktop
-$heading-line-height
-$family-sans-serif
-$border-radius
-```
